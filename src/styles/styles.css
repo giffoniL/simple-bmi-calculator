@@ -1,0 +1,36 @@
+.bmi-calculator {
+  font-family: sans-serif;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  font-size: 14px;
+}
+.bmi-calculator h2 {
+  margin-bottom: 20px;
+}
+.bmi-calculator .inputs {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.bmi-calculator .inputs .field {
+  margin-bottom: 10px;
+}
+.bmi-calculator .inputs .field h3 {
+  margin-bottom: 5px;
+}
+.bmi-calculator .inputs .field input {
+  width: 100%;
+  padding: 6px;
+}
+.bmi-calculator button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.bmi-calculator .message {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+/*# sourceMappingURL=styles.css.map */
